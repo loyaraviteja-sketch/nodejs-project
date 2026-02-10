@@ -1,0 +1,136 @@
+NODE-JS TEXT FILE:
+==================
+node-js is backend technology.
+node-js used to develop server side applications.
+we will develop node-js applications with the help of JavaScript.
+node-js supports modules/libraries.
+we will download these modules with the help of "npm" or "yaan"
+
+modules:
+========
+1)HTTP:
+-------
+HTTP modules used to develop HTTP servers.
+2)EXPRESS:
+---------
+EXPRESS used to develop REST APIS.
+EXPRESS is the js framework.
+EXPRESS framework used to develop RESTAPi
+ex: GET,PUT,POST,DELETE HEAD etc... REQUSETS.
+
+3)nodemailer:
+------------
+nodemailer module used to send emails.
+
+4)MONGO.DB:
+-----------
+MONGO.DB module used to connect mangodb database without schema(rules and regulations).
+
+5)MANGOOES:
+-----------
+MANGOOES module used to connect to mangodb database with schema(rules and regulations).
+
+6)cors:
+-------
+cors stands for Cross Origin Resources Sharing.
+cors module used to enable cors policy.
+
+7)bcrypt.js:
+------------
+bcrypt.js module used to perform encryption as well as decryption.
+
+8)JSON-WEBTOKEN:
+----------------
+JSON-WEBTOKEN used to generate tokens.
+we will use these tokens for authentication purpose these authentication
+ technically called as "token based authentication".
+
+ 9)dotenv:
+ ---------
+used to access information from dotenv file.
+dotenv file used to maintain applications credentails.
+like username,password,api key etc...
+
+10)multer:
+----------
+used to upload files 
+ ex: pdf files,docx files etc...
+
+11)mysql2:
+---------
+used to interact with the mysql database.
+
+12)zod:
+-------
+used to perform server side validations
+
+interview-questions:
+====================
+1)what is node.js?
+node.js is runtime environment.
+node.js is used to run JavaScript outside of browser.
+node.js is used to develop  fast and scalar rule backend applications.
+2)is node.js language or framework?
+node.js is not a language or framework.
+node.js is runtime environment build on top of google chrome v8 engine.
+3)why node.js is fast?
+node.js build on top of google chrome v8 engine.
+node.js applications are non-blcoking.
+node.js is internal follows event driven mechanism.
+4)explain event driven mechanism?
+
+5)what did you mean by non-blcoking i/o?
+same answer about question
+6)what is single thread at in node.js?
+same answer about question
+7)explain event loop?
+same answer about question
+8)what are modules in node.js?
+predefined block of code called as module or library.
+ex: EXPRESS,HTTP,MANGOOES,mangodb,mysql2,multer etc....
+9)how to download modules?
+we will download modules with the help of "npm" or "yaarn".
+modules by default downloads to node_modules directory.
+10)what is package.json?
+package.json file contains modules information
+ex: versions.
+11)what is package-lock.json?
+package-lock.json contains versions of modules and we may not upgrade that versions.
+require is used to import the modules.
+12)explain node_modules?
+npm install used to download node_modules.
+13)what is EXPRESS.js?
+EXPRESS.js is the JavaScript framework.
+EXPRESS.js used to develop RESTAPis.
+ex: GET,PUT,POST,DELETE HEAD etc... REQUSETS.
+14)what are RESTAPis?
+ RESTAPis are used to provide communication between client and server by using HTTP methods.
+15)what is difference between JavaScript and node.js?
+JavaScript is the frontend 
+node.js is the backend
+JavaScript is  run within the browser.
+node.js is run outside of the browser.
+JavaScript have dom.
+node.js won't have dom.
+16)what are the difference between GET AND POST?
+reading backend data called as GET.
+sending data to backend data called as POST.
+in GET data append to url.
+in POST we will send data by using request body.
+less security in GET.
+most security in POST.
+17)explain nodemon?
+nodemon is the tool used to restart the server whenever changes or detected.
+
+PROJECT TOKEN based authentication:
+===================================
+STEPS:
+======
+STEP-1:
+    Store images to AWS s3 bucket
+
+CICD PIPELINES WITH 
+
+09b6d5d9c04243f8b2762685d0b4c25a
+
+
